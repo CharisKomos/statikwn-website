@@ -261,6 +261,90 @@ const translations = {
 };
 
 
+Object.assign(translations.el, {
+  "hero.kicker": "ΣΤΑΤΙΚΗ ΜΗΧΑΝΙΚΗ · ΚΥΠΡΟΣ",
+  "hero.title": "Σχεδιασμός με ακρίβεια.<br />Κατασκευές με ασφάλεια.",
+  "hero.subtitle": "Στατικές και αντισεισμικές μελέτες, ενίσχυση υφιστάμενων κατασκευών και τεχνική υποστήριξη από τον σχεδιασμό έως το εργοτάξιο.",
+  "services.kicker": "ΤΟ ΑΝΤΙΚΕΙΜΕΝΟ ΜΑΣ",
+  "service.cta": "Συζητήστε το έργο σας",
+  "service.struct.detail": "Στατικά μοντέλα · Υπολογισμοί · Κατασκευαστικά σχέδια",
+  "service.renov.detail": "Αποτίμηση · Διερεύνηση βλαβών · Μελέτη ενίσχυσης",
+  "service.inspect.detail": "Επιμετρήσεις · BoQ · Τεκμηρίωση ποσοτήτων",
+  "service.consult.detail": "Σχήματα ράβδων · Μήκη κοπής · Ποσότητες",
+  "service.superv.detail": "Αυτοψίες · Έλεγχοι εφαρμογής · Διατακτικά πληρωμής",
+  "service.permit.detail": "Καταγραφή βλαβών · Τεχνικές εκθέσεις",
+  "process.kicker": "ΠΩΣ ΕΡΓΑΖΟΜΑΣΤΕ",
+  "process.title": "Από την πρώτη συνάντηση έως την εφαρμογή.",
+  "process.one.title": "Κατανόηση του έργου",
+  "process.one.text": "Καταγραφή απαιτήσεων, διαθέσιμων σχεδίων και αντικειμένου ανάθεσης.",
+  "process.two.title": "Μελέτη & συντονισμός",
+  "process.two.text": "Ανάπτυξη τεχνικών λύσεων σε συνεργασία με τους εμπλεκόμενους μελετητές.",
+  "process.three.title": "Τεκμηρίωση & παράδοση",
+  "process.three.text": "Παράδοση συμφωνημένων σχεδίων, υπολογισμών ή τεχνικών εγγράφων.",
+  "audience.kicker": "ΣΥΝΕΡΓΑΣΙΕΣ",
+  "audience.title": "Τεχνικός συνεργάτης για κάθε στάδιο του έργου.",
+  "audience.arch.title": "Αρχιτέκτονες & Μελετητές",
+  "audience.arch.text": "Στατική μελέτη, συντονισμός και λύσεις συμβατές με την αρχιτεκτονική.",
+  "audience.dev.title": "Developers & Επενδυτές",
+  "audience.dev.text": "Τεχνική υποστήριξη ανάπτυξης, κατασκευασιμότητα και τεκμηρίωση ποσοτήτων.",
+  "audience.contract.title": "Εργοληπτικές Εταιρείες",
+  "audience.contract.text": "Επιμετρήσεις, πίνακες κοπής οπλισμού και υποστήριξη στο εργοτάξιο.",
+  "audience.owner.title": "Ιδιοκτήτες Ακινήτων",
+  "audience.owner.text": "Μελέτες νέων κατασκευών, αξιολόγηση υφιστάμενων κτιρίων και τεχνικές εκθέσεις.",
+  "quote.kicker": "ΕΠΙΚΟΙΝΩΝΗΣΤΕ ΜΑΖΙ ΜΑΣ",
+  "quote.title": "Ας συζητήσουμε το έργο σας.",
+  "quote.subtitle": "Περιγράψτε τις ανάγκες σας ώστε να καθορίσουμε το κατάλληλο αντικείμενο και να σας ετοιμάσουμε προσφορά.",
+  "quote.emailhelp": "Για σχέδια και συνοδευτικά έγγραφα, στείλτε μας email.",
+  "form.location": "Τοποθεσία έργου",
+  "form.company": "Εταιρεία (προαιρετικά)",
+  "form.ptype": "Υπηρεσία που σας ενδιαφέρει",
+  "form.privacy": "Τα στοιχεία σας χρησιμοποιούνται για την επικοινωνία σχετικά με το αίτημά σας. Μην συμπεριλαμβάνετε ευαίσθητα προσωπικά δεδομένα.",
+  "meta.title": "STATIKΩΝ | Στατικές & Αντισεισμικές Μελέτες στην Κύπρο",
+  "meta.desc": "Στατικές και αντισεισμικές μελέτες, ενισχύσεις, επιμετρήσεις, BoQ, BBS και τεχνικοί έλεγχοι έργων στην Κύπρο."
+});
+Object.assign(translations.en, {
+  "hero.kicker": "STRUCTURAL ENGINEERING · CYPRUS",
+  "hero.title": "Precision in design.<br />Confidence in structures.",
+  "hero.subtitle": "Structural and seismic design, strengthening of existing structures and technical support from design through construction.",
+  "services.kicker": "OUR EXPERTISE",
+  "service.cta": "Discuss your project",
+  "service.struct.detail": "Structural models · Calculations · Construction drawings",
+  "service.renov.detail": "Assessment · Damage investigation · Strengthening design",
+  "service.inspect.detail": "Quantity take-offs · BoQ · Quantity documentation",
+  "service.consult.detail": "Bar shapes · Cutting lengths · Quantities",
+  "service.superv.detail": "Site visits · Construction checks · Payment certification support",
+  "service.permit.detail": "Defect records · Technical reports",
+  "process.kicker": "HOW WE WORK",
+  "process.title": "From the first discussion to construction.",
+  "process.one.title": "Understand the project",
+  "process.one.text": "Review of requirements, available drawings and scope.",
+  "process.two.title": "Design & coordination",
+  "process.two.text": "Development of technical solutions in coordination with the design team.",
+  "process.three.title": "Documentation & delivery",
+  "process.three.text": "Delivery of agreed drawings, calculations or technical documents.",
+  "audience.kicker": "COLLABORATION",
+  "audience.title": "A technical partner at every project stage.",
+  "audience.arch.title": "Architects & Consultants",
+  "audience.arch.text": "Structural design, coordination and solutions aligned with architecture.",
+  "audience.dev.title": "Developers & Investors",
+  "audience.dev.text": "Development support, buildability and quantity documentation.",
+  "audience.contract.title": "Contractors",
+  "audience.contract.text": "Quantity take-offs, bar bending schedules and site support.",
+  "audience.owner.title": "Property Owners",
+  "audience.owner.text": "New-build design, existing building assessments and technical reports.",
+  "quote.kicker": "GET IN TOUCH",
+  "quote.title": "Let’s discuss your project.",
+  "quote.subtitle": "Tell us what you need so we can define the scope and prepare a quotation.",
+  "quote.emailhelp": "For drawings and supporting documents, please email us directly.",
+  "form.location": "Project location",
+  "form.company": "Company (optional)",
+  "form.ptype": "Service of interest",
+  "form.privacy": "Your information is used to respond to your enquiry. Please do not include sensitive personal information.",
+  "meta.title": "STATIKΩΝ | Structural & Seismic Engineering in Cyprus",
+  "meta.desc": "Structural and seismic design, strengthening, quantity take-offs, BoQ, BBS and technical inspections across Cyprus."
+});
+Object.assign(translations.el, {"portfolio.sub.apartments":"Πολυκατοικίες","portfolio.sub.houses":"Κατοικίες","portfolio.sub.other":"Λοιπά Οικοδομικά Έργα","portfolio.sub.open":"Δείτε τα έργα","portfolio.sub.back":"Πίσω στις κατηγορίες","portfolio.sub.project":"έργο","portfolio.sub.projects":"έργα","portfolio.sub.photo":"φωτογραφία","portfolio.sub.photos":"φωτογραφίες","portfolio.sub.breadcrumb":"Οικοδομικά Έργα","portfolio.imageCaption":"Περιγραφή φωτογραφίας"});
+Object.assign(translations.en, {"portfolio.sub.apartments":"Apartment Buildings","portfolio.sub.houses":"Houses","portfolio.sub.other":"Other Building Projects","portfolio.sub.open":"Explore projects","portfolio.sub.back":"Back to categories","portfolio.sub.project":"project","portfolio.sub.projects":"projects","portfolio.sub.photo":"photo","portfolio.sub.photos":"photos","portfolio.sub.breadcrumb":"Building Projects","portfolio.imageCaption":"Image description"});
 const SUPPORTED = ['el', 'en'];
 const DEFAULT_LANG = 'el';
 let currentLang = DEFAULT_LANG;
@@ -358,6 +442,7 @@ try {
 } catch (e) {}
 
 applyLanguage(initial);
+document.querySelectorAll('[data-service]').forEach(link => link.addEventListener('click',()=>{document.getElementById('project-type').value=link.dataset.service;}));
 
 
 
@@ -370,7 +455,6 @@ const note = document.getElementById('formNote');
 
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
-
   note.textContent = t('form.sending');
   note.className = 'form-note';
 
@@ -451,6 +535,8 @@ let galleryGroups = [];
 let activeGroup = 0;
 let activeIndex = 0;
 let activeFilter = 'all';
+let activeSubcategory = null;
+let projectReturnFocus = null;
 
 
 const groupsContainer = document.getElementById('galleryGroups');
@@ -582,6 +668,10 @@ function getCategoryLabel(group) {
 }
 
 
+
+function getProjectDisplayTitle(group) {
+  return Number.isInteger(group.projectNumber) ? `STATIKΩΝ / ${group.projectNumber}` : tr(group.title);
+}
 
 function getProjectDescription(group) {
 
@@ -717,171 +807,67 @@ function refreshAvailableFilters() {
 /* PROJECT CARDS               */
 /* --------------------------- */
 
-function renderGroups() {
-
-  if (!groupsContainer) {
-    return;
-  }
-
-
-  groupsContainer.innerHTML = '';
-
-
-  const visibleGroups =
-    galleryGroups
-
-      .map(
-        (group, index) => ({
-          group,
-          index
-        })
-      )
-
-      .filter(
-        ({ group }) =>
-          projectMatchesFilter(
-            group,
-            activeFilter
-          )
-      );
-
-
-  if (galleryEmpty) galleryEmpty.hidden = visibleGroups.length > 0;
-
-  visibleGroups.forEach(
-    ({ group, index: gi }) => {
-
-      const card =
-        document.createElement(
-          'article'
-        );
-
-
-      card.className =
-        'project-card';
-
-
-      card.tabIndex = 0;
-
-
-      card.setAttribute(
-        'role',
-        'button'
-      );
-
-
-      card.setAttribute(
-        'aria-label',
-        tr(group.title)
-      );
-
-
-      const cover =
-        group.cover ||
-        (
-          group.images &&
-          group.images[0]
-            ? group.images[0].src
-            : ''
-        );
-
-
-      const categoryLabel =
-        getCategoryLabel(group);
-
-
-      const location =
-        getProjectLocation(group);
-
-
-      card.innerHTML = `
-
-        <div class="project-image">
-
-          <img
-            src="${cover}"
-            alt="${tr(group.title)}"
-            loading="lazy"
-          />
-
-          <div class="project-overlay">
-            <span>
-              ${t('portfolio.view')}
-            </span>
-          </div>
-
-        </div>
-
-
-        <div class="project-info">
-
-          ${
-            categoryLabel
-              ? `
-                <span class="project-category">
-                  ${categoryLabel}
-                </span>
-              `
-              : ''
-          }
-
-          <h3>
-            ${tr(group.title)}
-          </h3>
-
-          ${
-            location
-              ? `
-                <p>
-                  ${location}
-                </p>
-              `
-              : ''
-          }
-
-        </div>
-
-      `;
-
-
-      const open =
-        () => openProject(gi, 0);
-
-
-      card.addEventListener(
-        'click',
-        open
-      );
-
-
-      card.addEventListener(
-        'keydown',
-        (e) => {
-
-          if (
-            e.key === 'Enter' ||
-            e.key === ' '
-          ) {
-
-            e.preventDefault();
-
-            open();
-
-          }
-
-        }
-      );
-
-
-      groupsContainer
-        .appendChild(card);
-
-    }
-  );
-
+function portfolioText(tag, className, value) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  node.textContent = value;
+  return node;
 }
-
-
+function portfolioCount(n, type) {
+  return n + ' ' + t('portfolio.sub.' + (n === 1 ? type : type + 's'));
+}
+function buildingSubcategory(group) {
+  return ['apartments','houses'].includes(group.subcategory) ? group.subcategory : 'other';
+}
+function renderGroups() {
+  if (!groupsContainer) return;
+  groupsContainer.replaceChildren();
+  const trail = document.getElementById('portfolioTrail');
+  trail.replaceChildren();
+  trail.hidden = !activeSubcategory;
+  const visible = galleryGroups.map((group,index)=>({group,index})).filter(({group})=>projectMatchesFilter(group,activeFilter));
+  let displayed = 0;
+  function makeCard(title, cover, category, detail, action, open, isCollection) {
+    const card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'project-card portfolio-card' + (isCollection ? ' collection-card' : '');
+    const image = document.createElement('span');
+    image.className = 'project-image';
+    if (cover) {const img=document.createElement('img');img.src=cover;img.alt='';img.loading='lazy';image.append(img);}
+    const overlay=portfolioText('span','project-overlay',action);
+    image.append(overlay);
+    const info=document.createElement('span');info.className='project-info';
+    if(category)info.append(portfolioText('span','project-category',category));
+    info.append(portfolioText('span','portfolio-card-title',title));
+    if(detail)info.append(portfolioText('span','portfolio-card-detail',detail));
+    info.append(portfolioText('span','portfolio-card-action',action+' →'));
+    card.append(image,info);
+    card.addEventListener('click',()=>open(card));
+    groupsContainer.append(card);displayed++;
+  }
+  function showProject({group,index}) {
+    const count=Array.isArray(group.images)?group.images.length:0;
+    const loc=getProjectLocation(group);
+    const detail=[loc,portfolioCount(count,'photo')].filter(Boolean).join(' · ');
+    makeCard(getProjectDisplayTitle(group),group.cover||group.images?.[0]?.src,getCategoryLabel(group),detail,t('portfolio.view'),card=>{projectReturnFocus=card;openProject(index,0);},false);
+  }
+  if(activeSubcategory) {
+    const back=portfolioText('button','portfolio-back','← '+t('portfolio.sub.back'));back.type='button';
+    back.addEventListener('click',()=>{activeSubcategory=null;renderGroups();groupsContainer.querySelector('button')?.focus();});
+    trail.append(back,portfolioText('span','portfolio-crumb',t('portfolio.sub.breadcrumb')+' / '+t('portfolio.sub.'+activeSubcategory)));
+    visible.filter(({group})=>projectMatchesFilter(group,'building')&&buildingSubcategory(group)===activeSubcategory).forEach(showProject);
+  } else {
+    const buildings=visible.filter(({group})=>projectMatchesFilter(group,'building'));
+    for(const sub of ['apartments','houses','other']){
+      const matches=buildings.filter(({group})=>buildingSubcategory(group)===sub);
+      if(!matches.length)continue;
+      const cover=matches[0].group.cover||matches[0].group.images?.[0]?.src;
+      makeCard(t('portfolio.sub.'+sub),cover,t('portfolio.sub.breadcrumb'),portfolioCount(matches.length,'project'),t('portfolio.sub.open'),()=>{activeSubcategory=sub;renderGroups();trail.querySelector('button')?.focus();},true);
+    }
+    visible.filter(({group})=>!projectMatchesFilter(group,'building')).forEach(showProject);
+  }
+  if(galleryEmpty)galleryEmpty.hidden=displayed>0;
+}
 
 /* --------------------------- */
 /* FILTERS                     */
@@ -903,6 +889,7 @@ filterButtons.forEach(button => {
 
       activeFilter =
         button.dataset.filter || 'all';
+      activeSubcategory = null;
 
       filterButtons.forEach(btn => {
         btn.setAttribute('aria-pressed', String((btn.dataset.filter || 'all') === activeFilter));
@@ -955,8 +942,10 @@ function renderProjectModal() {
 
 
 
-  modalTitle.textContent =
-    tr(group.title);
+  modalTitle.textContent = getProjectDisplayTitle(group);
+  const subtitle = document.getElementById('modalProjectSubtitle');
+  subtitle.textContent = tr(group.title);
+  subtitle.hidden = !subtitle.textContent || subtitle.textContent === modalTitle.textContent;
 
 
 
@@ -1064,6 +1053,10 @@ function renderProjectModal() {
 
 
 
+  const caption = document.getElementById('modalImageCaption');
+  const photoDesc = item?.desc ? tr(item.desc) : '';
+  caption.textContent = photoDesc || '';
+  caption.hidden = !photoDesc || photoDesc === description;
   modalThumbs.innerHTML = '';
 
 
@@ -1191,6 +1184,8 @@ function closeProject() {
   document.body
     .classList
     .remove('modal-open');
+  if(projectReturnFocus?.isConnected) projectReturnFocus.focus();
+  projectReturnFocus = null;
 
 }
 

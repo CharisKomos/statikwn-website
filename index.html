@@ -6,7 +6,7 @@
   <title data-i18n="meta.title">STATIKΩΝ — Υπηρεσίες Πολιτικού Μηχανικού</title>
   <meta name="description" data-i18n="meta.desc" content="Η STATIKΩΝ προσφέρει επαγγελματικές υπηρεσίες πολιτικού μηχανικού, στατικές μελέτες και συμβουλευτική έργων. Ζητήστε προσφορά σήμερα." />
   <meta name="theme-color" content="#10283e" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=portfolio-4" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
   <link rel="icon" type="image/png" href="images/icon.png" />
 </head>
@@ -37,8 +37,9 @@
   <!-- HERO -->
   <section class="hero" id="home">
     <div class="container hero-inner">
-      <h1 data-i18n-html="hero.title">Σχεδιάζουμε με ακρίβεια.<br />Ενισχύουμε με γνώση.</h1>
-      <p data-i18n="hero.subtitle">Η STATIKΩΝ παρέχει υπηρεσίες στατικών και αντισεισμικών μελετών, αποτίμησης και ενίσχυσης υφιστάμενων κατασκευών, τεχνικής συμβουλευτικής, επιμετρήσεων και υποστήριξης έργων στην Κύπρο.</p>
+      <span class="hero-kicker" data-i18n="hero.kicker">ΣΤΑΤΙΚΗ ΜΗΧΑΝΙΚΗ · ΚΥΠΡΟΣ</span>
+      <h1 data-i18n-html="hero.title">Σχεδιασμός με ακρίβεια.<br />Κατασκευές με ασφάλεια.</h1>
+      <p data-i18n="hero.subtitle">Στατικές και αντισεισμικές μελέτες, ενίσχυση υφιστάμενων κατασκευών και τεχνική υποστήριξη από τον σχεδιασμό έως το εργοτάξιο.</p>
       <div class="hero-actions">
         <a href="#quote" class="btn btn-primary" data-i18n="hero.cta1">Ζητήστε Προσφορά</a>
         <a href="#portfolio" class="btn btn-outline" data-i18n="hero.cta2">Δείτε τα Έργα</a>
@@ -72,6 +73,7 @@
   <!-- SERVICES -->
   <section class="section" id="services">
     <div class="container">
+      <span class="section-label" data-i18n="services.kicker">ΤΟ ΑΝΤΙΚΕΙΜΕΝΟ ΜΑΣ</span>
       <h2 class="section-title" data-i18n="services.title">Υπηρεσίες</h2>
       <p class="section-subtitle" data-i18n="services.subtitle">Τεχνικές υπηρεσίες με έμφαση στην ασφάλεια, την αξιοπιστία και την πρακτική εφαρμογή στο εργοτάξιο.</p>
       <div class="grid grid-3">
@@ -79,31 +81,43 @@
           <div class="card-icon"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i></div>
           <h3 data-i18n="svc.struct.title">Στατικές & Αντισεισμικές Μελέτες</h3>
           <p data-i18n="svc.struct.desc">Στατική ανάλυση και σχεδιασμός νέων κατασκευών από οπλισμένο σκυρόδεμα, χάλυβα και άλλα δομικά υλικά.</p>
+          <p class="service-detail" data-i18n="service.struct.detail">Στατικά μοντέλα · Υπολογισμοί · Κατασκευαστικά σχέδια</p>
+          <a class="service-link" href="#quote" data-service="structural-design" data-i18n="service.cta">Συζητήστε το έργο σας</a>
         </div>
         <div class="card">
           <div class="card-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
           <h3 data-i18n="svc.renov.title">Στατική & Αντισεισμική Αναβάθμιση</h3>
           <p data-i18n="svc.renov.desc">Αξιολόγηση στατικής επάρκειας, διερεύνηση δομικών βλαβών και σχεδιασμός επεμβάσεων ενίσχυσης υφιστάμενων κατασκευών.</p>
+          <p class="service-detail" data-i18n="service.renov.detail">Αποτίμηση · Διερεύνηση βλαβών · Μελέτη ενίσχυσης</p>
+          <a class="service-link" href="#quote" data-service="structural-upgrading" data-i18n="service.cta">Συζητήστε το έργο σας</a>
         </div>
         <div class="card">
           <div class="card-icon"><i class="fa-solid fa-ruler-combined" aria-hidden="true"></i></div>
           <h3 data-i18n="svc.inspect.title">Επιμετρήσεις & Δελτία Ποσοτήτων</h3>
           <p data-i18n="svc.inspect.desc">Αναλυτικές επιμετρήσεις οικοδομικών εργασιών και σύνταξη Δελτίων Ποσοτήτων (BoQ) για κοστολόγηση και δημοπράτηση έργων.</p>
+          <p class="service-detail" data-i18n="service.inspect.detail">Επιμετρήσεις · BoQ · Τεκμηρίωση ποσοτήτων</p>
+          <a class="service-link" href="#quote" data-service="quantity-surveying" data-i18n="service.cta">Συζητήστε το έργο σας</a>
         </div>
         <div class="card">
           <div class="card-icon"><i class="fa-solid fa-list-ol" aria-hidden="true"></i></div>
           <h3 data-i18n="svc.consult.title">Πίνακες Κοπής & Κάμψης Οπλισμού</h3>
           <p data-i18n="svc.consult.desc">Σύνταξη πινάκων κοπής και διαμόρφωσης οπλισμού (BBS) με διαστάσεις, σχήματα και ποσότητες ανά δομικό στοιχείο.</p>
+          <p class="service-detail" data-i18n="service.consult.detail">Σχήματα ράβδων · Μήκη κοπής · Ποσότητες</p>
+          <a class="service-link" href="#quote" data-service="bar-bending-schedules" data-i18n="service.cta">Συζητήστε το έργο σας</a>
         </div>
         <div class="card">
           <div class="card-icon"><i class="fa-solid fa-helmet-safety" aria-hidden="true"></i></div>
           <h3 data-i18n="svc.superv.title">Επίβλεψη & Τεχνικός Έλεγχος Έργων</h3>
           <p data-i18n="svc.superv.desc">Επιτόπιοι έλεγχοι, παρακολούθηση κατασκευαστικών εργασιών και έλεγχος συμμόρφωσης με σχέδια και προδιαγραφές.</p>
+          <p class="service-detail" data-i18n="service.superv.detail">Αυτοψίες · Έλεγχοι εφαρμογής · Διατακτικά πληρωμής</p>
+          <a class="service-link" href="#quote" data-service="supervision" data-i18n="service.cta">Συζητήστε το έργο σας</a>
         </div>
         <div class="card">
           <div class="card-icon"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i></div>
           <h3 data-i18n="svc.permit.title">Οπτικοί Έλεγχοι & Τεχνικές Εκθέσεις</h3>
           <p data-i18n="svc.permit.desc">Αυτοψίες, καταγραφή φθορών και βλαβών, προκαταρκτική τεχνική αξιολόγηση και σύνταξη τεχνικών εκθέσεων.</p>
+          <p class="service-detail" data-i18n="service.permit.detail">Καταγραφή βλαβών · Τεχνικές εκθέσεις</p>
+          <a class="service-link" href="#quote" data-service="visual-inspection" data-i18n="service.cta">Συζητήστε το έργο σας</a>
         </div>
       </div>
     </div>
@@ -133,17 +147,18 @@
       </div>
 
       <!-- Cards are still generated dynamically by script.js -->
+      <div id="portfolioTrail" class="portfolio-trail" hidden></div>
       <div class="projects-grid gallery-groups" id="galleryGroups"></div>
       <p class="gallery-empty" id="galleryEmpty" data-i18n="portfolio.empty" hidden>Δεν υπάρχουν ακόμη δημοσιευμένα έργα σε αυτή την κατηγορία.</p>
 
     </div>
   </section>
 
+  <section class="section process-section" id="process"><div class="container"><span class="section-label" data-i18n="process.kicker">ΠΩΣ ΕΡΓΑΖΟΜΑΣΤΕ</span><h2 class="section-title" data-i18n="process.title">Από την πρώτη συνάντηση έως την εφαρμογή.</h2><div class="process-grid"><article><span class="step-index">01</span><h3 data-i18n="process.one.title">Κατανόηση του έργου</h3><p data-i18n="process.one.text">Καταγραφή απαιτήσεων, διαθέσιμων σχεδίων και αντικειμένου ανάθεσης.</p></article><article><span class="step-index">02</span><h3 data-i18n="process.two.title">Μελέτη &amp; συντονισμός</h3><p data-i18n="process.two.text">Ανάπτυξη τεχνικών λύσεων σε συνεργασία με τους εμπλεκόμενους μελετητές.</p></article><article><span class="step-index">03</span><h3 data-i18n="process.three.title">Τεκμηρίωση &amp; παράδοση</h3><p data-i18n="process.three.text">Παράδοση συμφωνημένων σχεδίων, υπολογισμών ή τεχνικών εγγράφων.</p></article></div></div></section>
+  <section class="section audience-section" id="collaboration"><div class="container"><span class="section-label" data-i18n="audience.kicker">ΣΥΝΕΡΓΑΣΙΕΣ</span><h2 class="section-title" data-i18n="audience.title">Τεχνικός συνεργάτης για κάθε στάδιο του έργου.</h2><div class="audience-grid"><article><span class="step-index">01</span><h3 data-i18n="audience.arch.title">Αρχιτέκτονες &amp; Μελετητές</h3><p data-i18n="audience.arch.text">Στατική μελέτη, συντονισμός και λύσεις συμβατές με την αρχιτεκτονική.</p></article><article><span class="step-index">02</span><h3 data-i18n="audience.dev.title">Developers &amp; Επενδυτές</h3><p data-i18n="audience.dev.text">Τεχνική υποστήριξη ανάπτυξης, κατασκευασιμότητα και τεκμηρίωση ποσοτήτων.</p></article><article><span class="step-index">03</span><h3 data-i18n="audience.contract.title">Εργοληπτικές Εταιρείες</h3><p data-i18n="audience.contract.text">Επιμετρήσεις, πίνακες κοπής οπλισμού και υποστήριξη στο εργοτάξιο.</p></article><article><span class="step-index">04</span><h3 data-i18n="audience.owner.title">Ιδιοκτήτες Ακινήτων</h3><p data-i18n="audience.owner.text">Μελέτες νέων κατασκευών, αξιολόγηση υφιστάμενων κτιρίων και τεχνικές εκθέσεις.</p></article></div></div></section>
   <!-- QUOTE FORM -->
   <section class="section" id="quote">
-    <div class="container narrow">
-      <h2 class="section-title" data-i18n="quote.title">Ζητήστε Προσφορά</h2>
-      <p class="section-subtitle" data-i18n="quote.subtitle">Πείτε μας για το έργο σας και θα επικοινωνήσουμε μαζί σας με μια εκτίμηση.</p>
+    <div class="container quote-layout"><div class="quote-intro"><span class="section-label" data-i18n="quote.kicker">ΕΠΙΚΟΙΝΩΝΗΣΤΕ ΜΑΖΙ ΜΑΣ</span><h2 class="section-title" data-i18n="quote.title">Ας συζητήσουμε το έργο σας.</h2><p class="section-subtitle" data-i18n="quote.subtitle">Περιγράψτε τις ανάγκες σας ώστε να καθορίσουμε το κατάλληλο αντικείμενο και να σας ετοιμάσουμε προσφορά.</p><a class="quote-contact" href="tel:+35796329117">+357 96329117</a><a class="quote-contact" href="mailto:info@statikwn.com.cy">info@statikwn.com.cy</a><p class="quote-emailhelp" data-i18n="quote.emailhelp">Για σχέδια και συνοδευτικά έγγραφα, στείλτε μας email.</p></div>
 
       <!-- IMPORTANT: replace the action URL with your own Formspree endpoint (see hosting notes) -->
       <form class="quote-form" id="quoteForm" action="https://formspree.io/f/xkolbvpj" method="POST">
@@ -176,14 +191,16 @@
             </select>
           </div>
         </div>
+        <div class="form-row"><div class="form-group"><label for="location" data-i18n="form.location">Τοποθεσία έργου</label><input id="location" name="location" type="text" /></div><div class="form-group"><label for="company" data-i18n="form.company">Εταιρεία (προαιρετικά)</label><input id="company" name="company" type="text" autocomplete="organization" /></div></div>
         <div class="form-group">
           <label for="message" data-i18n="form.details">Λεπτομέρειες Έργου *</label>
           <textarea id="message" name="message" rows="5" required
             data-i18n-placeholder="form.details.ph"
             placeholder="Περιγράψτε το έργο σας, την τοποθεσία, το αντικείμενο και το χρονοδιάγραμμα…"></textarea>
         </div>
+        <p class="form-privacy" data-i18n="form.privacy">Τα στοιχεία σας χρησιμοποιούνται για την επικοινωνία σχετικά με το αίτημά σας. Μην συμπεριλαμβάνετε ευαίσθητα προσωπικά δεδομένα.</p>
         <button type="submit" class="btn btn-primary btn-block" data-i18n="form.submit">Αποστολή Αιτήματος</button>
-        <p class="form-note" id="formNote"></p>
+        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
       </form>
     </div>
   </section>
@@ -228,6 +245,7 @@
       <div class="modal-project-head">
         <span class="project-category" id="modalCategory"></span>
         <h3 class="modal-project-title" id="modalTitle"></h3>
+        <p id="modalProjectSubtitle" class="modal-project-subtitle" hidden></p>
         <p class="modal-location" id="modalLocation"></p>
       </div>
 
@@ -237,6 +255,7 @@
           <img class="modal-project-image" id="modalImage" src="" alt="" />
           <button class="modal-nav modal-next" id="modalNext" type="button" aria-label="Next">&#8250;</button>
         </div>
+        <p id="modalImageCaption" class="modal-image-caption" hidden></p>
         <div class="modal-thumbs" id="modalThumbs"></div>
       </div>
 
@@ -250,6 +269,6 @@
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=portfolio-5"></script>
 </body>
 </html>

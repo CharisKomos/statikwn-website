@@ -25,7 +25,7 @@
       "el": "Πολυώροφο κτίριο διαμερισμάτων με προβόλους μπαλκονιών και κομψό κατακόρυφο πυρήνα κυκλοφορίας.",
       "en": "Multi-storey apartment building with cantilevered balconies and a sleek vertical circulation core."
     },
-    "projectNumber": 101
+    "projectNumber": 100
   },
   {
     "id": "three-storey-residential",
@@ -53,7 +53,7 @@
       "el": "Τριώροφη οικιστική ανάπτυξη με δώμα, ιδιωτικά μπαλκόνια και καλυμμένο χώρο στάθμευσης στο ισόγειο.",
       "en": "Three-storey residential development with rooftop terrace, private balconies, and covered ground-floor parking."
     },
-    "projectNumber": 102
+    "projectNumber": 101
   },
   {
     "id": "agios-athanasios-apartment-building",
@@ -95,7 +95,7 @@
       "el": "Άγιος Αθανάσιος",
       "en": "Agios Athanasios"
     },
-    "projectNumber": 100
+    "projectNumber": 102
   },
   {
     "id": "sia-residence",

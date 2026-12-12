@@ -403,17 +403,6 @@ function applyLanguage(lang) {
       .replace('{year}', new Date().getFullYear());
   }
 
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    const isActive = btn.getAttribute('data-lang') === lang;
-
-    btn.classList.toggle('active', isActive);
-    btn.setAttribute('aria-pressed', String(isActive));
-  });
-
-  try {
-    localStorage.setItem('lang', lang);
-  } catch (e) {}
-
   langListeners.forEach(fn => {
     try {
       fn(currentLang);
@@ -422,26 +411,14 @@ function applyLanguage(lang) {
 }
 
 
-// Language buttons
-document.querySelectorAll('.lang-btn').forEach(btn => {
-  btn.addEventListener('click', () => {
-    applyLanguage(btn.getAttribute('data-lang'));
-  });
+// The page URL determines the language, including on first visit.
+applyLanguage(document.documentElement.lang);
+document.querySelectorAll('.lang-btn').forEach(link => {
+  const path = link.getAttribute('href');
+  const sync = () => { link.href = path + location.search + location.hash; };
+  sync();
+  window.addEventListener('hashchange', sync);
 });
-
-
-// Initial language
-let initial = DEFAULT_LANG;
-
-try {
-  const saved = localStorage.getItem('lang');
-
-  if (saved && SUPPORTED.includes(saved)) {
-    initial = saved;
-  }
-} catch (e) {}
-
-applyLanguage(initial);
 document.querySelectorAll('[data-service]').forEach(link => link.addEventListener('click',()=>{document.getElementById('project-type').value=link.dataset.service;}));
 
 
@@ -757,7 +734,7 @@ async function loadGallery() {
 
     const res =
       await fetch(
-        'gallery.json',
+        '/gallery.json',
         {
           cache: 'no-cache'
         }
@@ -768,6 +745,14 @@ async function loadGallery() {
 
       galleryGroups =
         await res.json();
+
+      // Resolve project assets relative to the shared gallery manifest.
+      for (const group of galleryGroups) {
+        if (group.cover) group.cover = new URL(group.cover, res.url).href;
+        for (const image of group.images || []) {
+          if (image.src) image.src = new URL(image.src, res.url).href;
+        }
+      }
 
     } else {
 

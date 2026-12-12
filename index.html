@@ -7,6 +7,9 @@
   <title data-i18n="meta.title">STATIKΩΝ | Στατικές &amp; Αντισεισμικές Μελέτες στην Κύπρο</title>
   <meta name="description" data-i18n="meta.desc" content="Στατικές και αντισεισμικές μελέτες, ενισχύσεις, επιμετρήσεις, BoQ, BBS και τεχνικοί έλεγχοι έργων στην Κύπρο." />
   <link rel="canonical" href="https://statikwn.com.cy/" />
+  <link rel="alternate" hreflang="el" href="https://statikwn.com.cy/" />
+  <link rel="alternate" hreflang="en" href="https://statikwn.com.cy/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://statikwn.com.cy/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="el_CY" />
   <meta property="og:site_name" content="STATIKΩΝ" />
@@ -90,16 +93,16 @@
   }
   </script>
   <meta name="theme-color" content="#10283e" />
-  <link rel="stylesheet" href="styles.css?v=portfolio-4" />
+  <link rel="stylesheet" href="/styles.css?v=portfolio-4" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
-  <link rel="icon" type="image/png" href="images/icon.png" />
+  <link rel="icon" type="image/png" href="/images/icon.png" />
 </head>
 <body>
 
   <!-- HEADER / NAV -->
   <header class="site-header">
     <div class="container nav-wrap">
-      <a href="#home" class="brand"><img src="images/logo.png" alt="STATIKΩΝ" class="brand-logo" /></a>
+      <a href="#home" class="brand"><img src="/images/logo.png" alt="STATIKΩΝ" class="brand-logo" /></a>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -110,9 +113,9 @@
         <a href="#quote" data-i18n="nav.quote">Ζητήστε Προσφορά</a>
         <a href="#contact" data-i18n="nav.contact">Επικοινωνία</a>
         <div class="lang-switch" role="group" aria-label="Language">
-          <button type="button" class="lang-btn" data-lang="el">ΕΛ</button>
+          <a class="lang-btn active" data-lang="el" href="/" hreflang="el" aria-current="page">ΕΛ</a>
           <span class="lang-sep">/</span>
-          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <a class="lang-btn" data-lang="en" href="/en/" hreflang="en">EN</a>
         </div>
       </nav>
     </div>
@@ -135,7 +138,7 @@
   <section class="section about-section" id="about" aria-labelledby="aboutTitle">
     <div class="container about-layout">
       <div class="about-image-wrap">
-        <img class="about-image" src="gallery/1%20-%20Apartment%20Buildings/multi-storey-block.jpg" alt="Σύγχρονο κτίριο οπλισμένου σκυροδέματος" data-i18n-alt="about.imageAlt" loading="lazy" decoding="async" />
+        <img class="about-image" src="/gallery/1%20-%20Apartment%20Buildings/multi-storey-block.jpg" alt="Σύγχρονο κτίριο οπλισμένου σκυροδέματος" data-i18n-alt="about.imageAlt" loading="lazy" decoding="async" />
       </div>
       <div class="about-content">
         <span class="section-label" data-i18n="about.kicker">Η ΠΡΟΣΕΓΓΙΣΗ ΜΑΣ</span>
@@ -313,7 +316,7 @@
   <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container">
-      <img src="images/logo.png" alt="STATIKΩΝ" class="footer-logo" />
+      <img src="/images/logo.png" alt="STATIKΩΝ" class="footer-logo" />
       <p data-i18n="footer.tagline">Υπηρεσίες Πολιτικού Μηχανικού & Στατικών Μελετών</p>
       <p class="footer-copy" id="footerCopy"></p>
     </div>
@@ -353,6 +356,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=portfolio-5"></script>
+  <script src="/script.js?v=languages-1"></script>
 </body>
 </html>

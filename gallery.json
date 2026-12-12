@@ -39,7 +39,7 @@
       "el": "Οικοδομικά Έργα",
       "en": "Building Projects"
     },
-    "cover": "gallery/1%20-%20Apartment%20Buildings/three-storey-residential.jpg",
+    "cover": "images/three-storey-residential.webp",
     "images": [
       {
         "src": "gallery/1%20-%20Apartment%20Buildings/three-storey-residential.jpg",
@@ -61,7 +61,7 @@
       "el": "Πολυκατοικία – Άγιος Αθανάσιος",
       "en": "Agios Athanasios Apartment Building"
     },
-    "cover": "gallery/5%20-%20Agios%20Athanasios%20Apartment%20Building/1.png",
+    "cover": "images/agios-athanasios-apartment-building.webp",
     "images": [
       {
         "src": "gallery/5%20-%20Agios%20Athanasios%20Apartment%20Building/1.png",
@@ -103,7 +103,7 @@
       "el": "Κατοικία – Σια",
       "en": "Sia Residence"
     },
-    "cover": "gallery/6%20-%20Sia%20Residence/%CE%A0%CE%A1%CE%9F%CE%A3%CE%9F%CE%A8%CE%97%20%CE%A4%CE%A1%CE%99%CE%A3%CE%94%CE%99%CE%91%CE%A3%CE%A4%CE%91%CE%A4%CE%9F.jpg",
+    "cover": "images/residence-preview.webp",
     "images": [
       {
         "src": "gallery/6%20-%20Sia%20Residence/%CE%A0%CE%A1%CE%9F%CE%A3%CE%9F%CE%A8%CE%97%20%CE%A4%CE%A1%CE%99%CE%A3%CE%94%CE%99%CE%91%CE%A3%CE%A4%CE%91%CE%A4%CE%9F.jpg",
@@ -152,7 +152,7 @@
       "el": "Διώροφη Κατοικία – Άγιος Αθανάσιος",
       "en": "Agios Athanasios Two Storey Residence"
     },
-    "cover": "gallery/7%20-%20Agios%20Athanasios%20Two%20Storey%20Residence/ext%201.jpg",
+    "cover": "images/agios-athanasios-two-storey-residence.webp",
     "images": [
       {
         "src": "gallery/7%20-%20Agios%20Athanasios%20Two%20Storey%20Residence/ext%201.jpg",
@@ -201,7 +201,7 @@
       "el": "Διώροφη κατοικία από οπλισμένο σκυρόδεμα",
       "en": "Two-storey Reinforced Concrete Residence"
     },
-    "cover": "gallery/2%20-%20Semi-Detached%20Houses/semi-detached-pair.jpg",
+    "cover": "images/semi-detached-houses.webp",
     "images": [
       {
         "src": "gallery/2%20-%20Semi-Detached%20Houses/semi-detached-pair.jpg",
